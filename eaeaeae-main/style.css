@@ -1,0 +1,91 @@
+body {
+  background-color: #666666;
+background-image: url('https://www.matichon.co.th/wp-content/uploads/2022/04/%E0%B8%AB%E0%B8%A7%E0%B8%A2-1.jpg');
+background-position: left center;
+background-size: cover;
+background-repeat: no-repeat;
+}
+nav {
+  background: #3f86a7;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+nav ul li {
+  float: left;
+}
+nav ul li a {
+  display: block;
+  color: rgb(231, 231, 231);
+  padding: 16px 20px;
+  text-decoration: none;
+  font-size: 18px;
+}
+nav ul li a:hover {
+  background: #358a39;
+}
+.container {
+  background: rgba(226, 226, 226, 0.85); /* พื้นหลังขาวโปร่งใส */
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  margin: 30px auto 60px;
+  width: 80%;
+  max-width: 700px;
+  text-align: center;
+}
+
+.prize-box {
+  display: inline-block;
+  background: #37658b;
+  color: rgb(255, 255, 255);
+  font-size: 32px;
+  font-weight: bold;
+  padding: 15px 25px;
+  border-radius: 12px;
+  margin: 15px 25px;
+  width: 100px;
+}
+button {
+  background: #30be5a;
+  color: rgb(247, 239, 239);
+  font-size: 20px;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+button:hover {
+  background: #006a88;
+}
+footer {
+  background: #236a86;
+  color: rgb(218, 213, 213);
+  text-align: center;
+  padding: 15px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  padding: 8px;
+  border-bottom: 1px solid #000000;
+}
+.back-btn {
+  background-color: #3ca33f;
+  margin-top: 20px;
+}
+#resultMsg {
+  font-size: 20px;
+  margin-top: 20px;
+  font-weight: bold;
+}
